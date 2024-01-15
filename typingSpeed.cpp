@@ -6,7 +6,6 @@
 #include<math.h>
 using namespace std;
 
-//Colors definition
 #define cg "\033[1;32m"
 #define cy "\033[1;33m"
 #define cr "\033[1;31m"
